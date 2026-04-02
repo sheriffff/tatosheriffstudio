@@ -8,7 +8,7 @@ export default {
   },
   home: {
     tagline: 'Ninguna de mis piezas es igual',
-    subtitle: 'Cerámica artesanal — loza pintada a mano y esmaltada sin plomo',
+    subtitle: 'Cerámica artesanal — loza pintada a mano\ny esmaltada sin plomo',
     cta: 'Ver obra',
   },
   about: {

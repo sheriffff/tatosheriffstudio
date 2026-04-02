@@ -6,6 +6,11 @@ import PieceModal from '../components/PieceModal.vue'
 
 const { t } = useI18n()
 const selectedPiece = ref(null)
+const loaded = ref({})
+
+function onLoad(id) {
+  loaded.value = { ...loaded.value, [id]: true }
+}
 </script>
 
 <template>
@@ -30,7 +35,9 @@ const selectedPiece = ref(null)
             <img
               :src="piece.image"
               :alt="`Pieza ${piece.id}`"
-              class="w-full h-auto object-cover transition-transform duration-500 group-hover:scale-105"
+              class="w-full h-auto object-cover transition-all duration-700 group-hover:scale-105"
+              :class="loaded[piece.id] ? 'opacity-100' : 'opacity-0'"
+              @load="onLoad(piece.id)"
             />
           </div>
         </div>

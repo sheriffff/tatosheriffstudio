@@ -8,7 +8,7 @@ export default {
   },
   home: {
     tagline: 'No two pieces are ever the same',
-    subtitle: 'Handmade ceramics — hand-painted earthenware with lead-free glaze',
+    subtitle: 'Handmade ceramics — hand-painted earthenware\nwith lead-free glaze',
     cta: 'See work',
   },
   about: {
