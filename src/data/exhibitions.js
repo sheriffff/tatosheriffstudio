@@ -77,4 +77,28 @@ export const exhibitions = [
     link: null,
     image: '/images/exhibitions/ponferrada.jpg',
   },
+  {
+    id: 14,
+    name: { es: 'Alfaranjuez — Feria de Alfarería y Cerámica de Aranjuez', en: 'Alfaranjuez — Aranjuez Pottery & Ceramics Fair' },
+    link: null,
+    image: null,
+  },
+  {
+    id: 15,
+    name: { es: 'Feria de Cerámica de Avilés', en: 'Avilés Ceramics Fair' },
+    link: null,
+    image: null,
+  },
+  {
+    id: 16,
+    name: { es: 'Lan Berri — Feria de Cerámica de Vitoria-Gasteiz', en: 'Lan Berri — Vitoria-Gasteiz Ceramics Fair' },
+    link: null,
+    image: null,
+  },
+  {
+    id: 17,
+    name: { es: 'Feria de Alfarería de Salvatierra de los Barros', en: 'Salvatierra de los Barros Pottery Fair' },
+    link: null,
+    image: null,
+  },
 ]

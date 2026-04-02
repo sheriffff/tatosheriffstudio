@@ -35,12 +35,20 @@ const links = [
       </div>
 
       <div class="flex items-center gap-4">
-        <button
-          @click="toggleLocale"
-          class="text-xs tracking-widest text-dark-200 hover:text-sea-400 transition-colors cursor-pointer uppercase border border-dark-400 rounded-full px-3 py-1"
-        >
-          {{ locale === 'es' ? 'EN' : 'ES' }}
-        </button>
+        <div class="flex items-center gap-1">
+          <button
+            @click="locale !== 'es' && toggleLocale()"
+            class="text-xl leading-none transition-all duration-200 cursor-pointer"
+            :class="locale === 'es' ? 'opacity-100 scale-110' : 'opacity-40 hover:opacity-70'"
+            aria-label="Español"
+          >🇪🇸</button>
+          <button
+            @click="locale !== 'en' && toggleLocale()"
+            class="text-xl leading-none transition-all duration-200 cursor-pointer"
+            :class="locale === 'en' ? 'opacity-100 scale-110' : 'opacity-40 hover:opacity-70'"
+            aria-label="English"
+          >🇬🇧</button>
+        </div>
 
         <button
           @click="menuOpen = !menuOpen"

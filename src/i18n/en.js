@@ -7,7 +7,7 @@ export default {
     contact: 'Contact',
   },
   home: {
-    tagline: 'No two pieces are ever the same',
+    tagline: 'Every piece I paint is a moment of my life. That\'s why no two are alike.',
     subtitle: 'Handmade ceramics — hand-painted earthenware\nwith lead-free glaze',
     cta: 'See work',
   },
@@ -36,7 +36,7 @@ export default {
   },
   contact: {
     title: 'Contact',
-    text: 'Like what you see? Let\'s talk!',
+    text: 'Like what you see? Text me!',
     whatsapp: 'Message me on WhatsApp',
     instagram: 'Follow me on Instagram',
   },

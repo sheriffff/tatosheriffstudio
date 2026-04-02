@@ -20,7 +20,7 @@ const { t } = useI18n()
       <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-tight tracking-wide">
         {{ t('home.tagline') }}
       </h1>
-      <p class="mt-6 text-lg md:text-xl text-dark-100/80 max-w-xl mx-auto whitespace-pre-line">
+      <p class="mt-6 text-lg md:text-xl text-black max-w-xl mx-auto whitespace-pre-line">
         {{ t('home.subtitle') }}
       </p>
       <RouterLink

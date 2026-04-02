@@ -7,7 +7,7 @@ export default {
     contact: 'Contacto',
   },
   home: {
-    tagline: 'Ninguna de mis piezas es igual',
+    tagline: 'Cada pieza que pinto es un momento de mi vida. Por eso no hay dos iguales.',
     subtitle: 'Cerámica artesanal — loza pintada a mano\ny esmaltada sin plomo',
     cta: 'Ver obra',
   },
@@ -36,7 +36,7 @@ export default {
   },
   contact: {
     title: 'Contacto',
-    text: '¿Te gusta lo que ves? ¡Hablemos!',
+    text: '¿Te gusta lo que ves? ¡Escríbeme!',
     whatsapp: 'Escríbeme por WhatsApp',
     instagram: 'Sígueme en Instagram',
   },
