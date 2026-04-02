@@ -1,0 +1,80 @@
+export const exhibitions = [
+  {
+    id: 1,
+    name: { es: 'Alfabur — Feria de Cerámica de Burgos', en: 'Alfabur — Burgos Ceramics Fair' },
+    link: 'https://alfabur.com',
+    image: '/images/exhibitions/burgos.jpg',
+  },
+  {
+    id: 2,
+    name: { es: 'Argila — Fira de la Terrissa de la Galera', en: 'Argila — La Galera Ceramics Fair' },
+    link: 'https://www.firadelaterrissa.com',
+    image: '/images/exhibitions/la-galera.jpg',
+  },
+  {
+    id: 3,
+    name: { es: 'NACE — Feria Nacional de Alfarería y Cerámica de Navarrete', en: 'NACE — Navarrete National Pottery & Ceramics Fair' },
+    link: 'https://ferianace.com',
+    image: '/images/exhibitions/navarrete.jpg',
+  },
+  {
+    id: 4,
+    name: { es: 'Feria de Artesanía de Valladolid', en: 'Valladolid Craft Fair' },
+    link: 'https://www.foacal.es',
+    image: '/images/exhibitions/valladolid.jpg',
+  },
+  {
+    id: 5,
+    name: { es: 'Feira Nacional de Artesanato de Vila do Conde', en: 'Vila do Conde National Craft Fair' },
+    link: 'https://feiranacionaldeartesanato.com',
+    image: '/images/exhibitions/vila-do-conde.jpg',
+  },
+  {
+    id: 6,
+    name: { es: 'Feria de Artesanía de Guadalajara', en: 'Guadalajara Craft Fair' },
+    link: 'https://www.artesaniadeguadalajara.com',
+    image: '/images/exhibitions/guadalajara.jpg',
+  },
+  {
+    id: 7,
+    name: { es: 'FARCAMA — Feria de Artesanía de Castilla-La Mancha (Toledo)', en: 'FARCAMA — Castilla-La Mancha Craft Fair (Toledo)' },
+    link: 'https://www.feriafarcama.es',
+    image: '/images/exhibitions/toledo.jpg',
+  },
+  {
+    id: 8,
+    name: { es: 'Alfaralmería — Feria de Alfarería de Almería', en: 'Alfaralmería — Almería Pottery Fair' },
+    link: null,
+    image: '/images/exhibitions/almeria.jpg',
+  },
+  {
+    id: 9,
+    name: { es: 'Feria de Botijeros de Ciudad Rodrigo', en: 'Ciudad Rodrigo Pottery Fair' },
+    link: null,
+    image: '/images/exhibitions/ciudad-rodrigo.jpg',
+  },
+  {
+    id: 10,
+    name: { es: 'Feria de la Cerámica y Alfarería Popular de Zamora', en: 'Zamora Popular Ceramics & Pottery Fair' },
+    link: null,
+    image: '/images/exhibitions/zamora.jpg',
+  },
+  {
+    id: 11,
+    name: { es: 'Feria de Alfarería y Cerámica de León', en: 'León Pottery & Ceramics Fair' },
+    link: null,
+    image: '/images/exhibitions/leon.jpg',
+  },
+  {
+    id: 12,
+    name: { es: 'Feria de Cerámica San Mateo de Logroño', en: 'Logroño San Mateo Ceramics Fair' },
+    link: null,
+    image: '/images/exhibitions/logrono.jpg',
+  },
+  {
+    id: 13,
+    name: { es: 'Embarrarte — Feria Internacional de Cerámica de Ponferrada', en: 'Embarrarte — Ponferrada International Ceramics Fair' },
+    link: null,
+    image: '/images/exhibitions/ponferrada.jpg',
+  },
+]

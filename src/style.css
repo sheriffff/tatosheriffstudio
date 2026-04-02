@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sea-50: #e8f8fa;
+  --color-sea-100: #c5eef3;
+  --color-sea-200: #8fdde7;
+  --color-sea-300: #59ccdb;
+  --color-sea-400: #33b8ca;
+  --color-sea-500: #2aafbf;
+  --color-sea-600: #1e8a97;
+  --color-sea-700: #186d78;
+  --color-sea-800: #145259;
+  --color-sea-900: #0f3a3f;
+
+  --color-dark-50: #f5f0eb;
+  --color-dark-100: #e8e0d8;
+  --color-dark-200: #a89e92;
+  --color-dark-300: #6b6259;
+  --color-dark-400: #3d3731;
+  --color-dark-500: #272421;
+  --color-dark-600: #1e1c1a;
+  --color-dark-700: #181614;
+  --color-dark-800: #121110;
+  --color-dark-900: #0e0d0b;
+
+  --font-heading: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+  --font-logo: 'Satisfy', cursive;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-dark-700);
+  color: var(--color-dark-100);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+}
+
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
