@@ -81,24 +81,24 @@ export const exhibitions = [
     id: 14,
     name: { es: 'Alfaranjuez — Feria de Alfarería y Cerámica de Aranjuez', en: 'Alfaranjuez — Aranjuez Pottery & Ceramics Fair' },
     link: null,
-    image: null,
+    image: '/images/exhibitions/aranjuez.jpg',
   },
   {
     id: 15,
     name: { es: 'Feria de Cerámica de Avilés', en: 'Avilés Ceramics Fair' },
     link: null,
-    image: null,
+    image: '/images/exhibitions/aviles.jpg',
   },
   {
     id: 16,
     name: { es: 'Lan Berri — Feria de Cerámica de Vitoria-Gasteiz', en: 'Lan Berri — Vitoria-Gasteiz Ceramics Fair' },
     link: null,
-    image: null,
+    image: '/images/exhibitions/vitoria.jpg',
   },
   {
     id: 17,
     name: { es: 'Feria de Alfarería de Salvatierra de los Barros', en: 'Salvatierra de los Barros Pottery Fair' },
     link: null,
-    image: null,
+    image: '/images/exhibitions/salvatierra.jpg',
   },
 ]

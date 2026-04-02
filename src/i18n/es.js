@@ -7,8 +7,8 @@ export default {
     contact: 'Contacto',
   },
   home: {
-    tagline: 'Cada pieza que pinto es un momento de mi vida. Por eso no hay dos iguales.',
-    subtitle: 'Cerámica artesanal — loza pintada a mano\ny esmaltada sin plomo',
+    tagline: 'Cada pieza que pinto<br>es un momento de mi vida.<br>Por eso no hay dos iguales.',
+      subtitle: 'Cerámica artesanal — loza pintada a mano\ny esmaltada sin plomo',
     cta: 'Ver obra',
   },
   about: {

@@ -16,11 +16,9 @@ const { t } = useI18n()
       <div class="absolute inset-0 bg-gradient-to-b from-dark-800/60 via-dark-800/40 to-dark-700"></div>
     </div>
 
-    <div class="relative z-10 text-center px-6 max-w-3xl">
-      <h1 class="font-heading text-5xl md:text-7xl lg:text-8xl font-bold text-white leading-tight tracking-wide">
-        {{ t('home.tagline') }}
-      </h1>
-      <p class="mt-6 text-lg md:text-xl text-black max-w-xl mx-auto whitespace-pre-line">
+    <div class="relative z-10 text-center px-6 max-w-4xl">
+      <h1 class="font-heading text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight tracking-wide" v-html="t('home.tagline')"></h1>
+      <p class="mt-6 text-xl md:text-2xl text-white max-w-xl mx-auto whitespace-pre-line">
         {{ t('home.subtitle') }}
       </p>
       <RouterLink
